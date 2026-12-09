@@ -1,0 +1,16 @@
+{
+  "name": "gydplatform-edge-raspberry",
+  "version": "1.0.0",
+  "description": "Raspberry Pi edge listener for GydPlatform Smartlock on Polygon Amoy",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node healthcheck.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "ethers": "^6.16.0",
+    "viem": "^2.48.11"
+  }
+}
