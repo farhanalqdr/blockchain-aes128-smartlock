@@ -1,0 +1,22 @@
+# Runtime credentials (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*secrets*.json
+
+# Dependencies, OS/editor files, and runtime outputs
+node_modules/
+logs/
+*.log
+npm-debug.log*
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.idea/
+*.local
